@@ -1,0 +1,22 @@
+public class EvenOddCount
+{
+	int[] arr = {1,2,3,4,5,67,};
+	int even = 0,odd =0;
+	
+	public void ecal()
+	{
+		for(num: arr)
+		{
+			if(num%2 == 0)
+			{
+				even++;
+			}else
+			{
+				odd++;
+			}
+		}
+		System.out.println("Even: "+even);
+		Sytem.out.println("Odd: "+odd);
+		
+	}
+}
